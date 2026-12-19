@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Taha Ahsan — Freelance Writer for Founders &amp; Brands</title>
-<meta name="description" content="Taha Ahsan is a freelance writer for founders and brands — LinkedIn ghostwriting, SEO blog writing, and website copywriting delivered fast, original, and SEO-friendly.">
+<title>Taha Ahsan — Freelance Writer and Python, Cloud &amp; DevOps Developer</title>
+<meta name="description" content="Taha Ahsan is a freelance writer and Python, Cloud and DevOps developer — LinkedIn ghostwriting, SEO blogs and website copy, plus AWS EKS, Terraform, Kubernetes, CI/CD and AI systems, all public on GitHub.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -799,6 +799,22 @@ section{position:relative;z-index:1;scroll-margin-top:calc(var(--header-h) + 18p
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;}
   .reveal{opacity:1;transform:none;}
 }
+
+/* ---------- skills & engineering projects ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+.skill-card h3{margin:0 0 6px;font-size:1.12rem;}
+.skill-card>p{color:var(--muted);font-size:.9rem;margin:0 0 16px;}
+.skill-card .tag-list{margin-bottom:0;}
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;margin-top:26px;}
+.proj-card{display:flex;flex-direction:column;}
+.proj-card h3{margin:10px 0 8px;font-size:1.18rem;}
+.proj-card p{color:var(--text-dim);font-size:.95rem;margin:0 0 16px;}
+.proj-card .tag-list{margin-bottom:18px;}
+.proj-link{margin-top:auto;color:var(--accent-hi);text-decoration:none;font-weight:600;font-size:.92rem;}
+.proj-link:hover{text-decoration:underline;}
+.proj-more{margin-top:26px;color:var(--text-dim);font-size:.95rem;}
+.proj-more a{color:var(--accent-hi);text-decoration:none;}
+.proj-more a:hover{text-decoration:underline;}
 </style>
 </head>
 <body>
@@ -811,13 +827,15 @@ section{position:relative;z-index:1;scroll-margin-top:calc(var(--header-h) + 18p
       <span class="brand-mark">TA</span>
       <span class="brand-text">
         <b>Taha Ahsan</b>
-        <span>Freelance Writer</span>
+        <span>Writer · Python, Cloud &amp; DevOps</span>
       </span>
     </a>
 
     <nav class="nav-links" id="navLinks" aria-label="Primary">
       <a href="#services">Services</a>
       <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#engineering">Engineering</a>
       <a href="#why">Why me</a>
       <a href="#pricing">Pricing</a>
       <a href="#contact">Contact</a>
@@ -867,7 +885,7 @@ section{position:relative;z-index:1;scroll-margin-top:calc(var(--header-h) + 18p
         <div class="avatar">TA</div>
         <div>
           <b>Taha Ahsan</b>
-          <span>Writer · Ghostwriter · Copywriter</span>
+          <span>Writer · Python, Cloud &amp; DevOps Developer</span>
         </div>
       </div>
 
@@ -1038,6 +1056,86 @@ section{position:relative;z-index:1;scroll-margin-top:calc(var(--header-h) + 18p
     </div>
 
     <p class="note reveal">Want to see real samples? Message me and I will share recent writing on a call.</p>
+  </div>
+</section>
+
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <p class="kicker">Skills</p>
+        <h2>I write about systems I can actually build</h2>
+      </div>
+      <p class="lede">
+        With a BS in Computer Science, I build complete systems end to end: the application, its tests,
+        the container, the Kubernetes manifests, the Terraform and the pipeline that ships it.
+        Everything below is backed by public code on <a href="https://github.com/taha080" target="_blank" rel="noopener">github.com/taha080</a>.
+      </p>
+    </div>
+    <div class="skills-grid">
+      <article class="card skill-card reveal"><h3>Cloud and DevOps</h3><p>Infrastructure as code and the pipeline that ships it, end to end.</p><div class="tag-list"><span class="tag">AWS EKS</span><span class="tag">ECR</span><span class="tag">VPC</span><span class="tag">IAM &amp; IRSA</span><span class="tag">RDS PostgreSQL</span><span class="tag">S3</span><span class="tag">DynamoDB</span><span class="tag">KMS</span><span class="tag">CloudWatch</span><span class="tag">ALB</span><span class="tag">NAT</span><span class="tag">Terraform</span><span class="tag">Kubernetes</span><span class="tag">Helm</span><span class="tag">Kustomize</span><span class="tag">Argo CD</span><span class="tag">Docker</span><span class="tag">GitHub Actions CI/CD</span><span class="tag">GHCR</span><span class="tag">kind</span><span class="tag">Prometheus</span><span class="tag">Trivy</span></div></article>
+      <article class="card skill-card reveal"><h3>Backend</h3><p>APIs and services with tests, metrics and proper error handling.</p><div class="tag-list"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Go</span><span class="tag">REST APIs</span><span class="tag">SQLAlchemy</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">Supabase</span><span class="tag">pytest</span><span class="tag">ruff</span><span class="tag">bandit</span></div></article>
+      <article class="card skill-card reveal"><h3>AI engineering</h3><p>AI systems that run in the real world, not just in a demo.</p><div class="tag-list"><span class="tag">Model Context Protocol (MCP)</span><span class="tag">RAG</span><span class="tag">Chroma</span><span class="tag">Local embeddings</span><span class="tag">Groq</span><span class="tag">Ollama</span><span class="tag">LLM observability</span><span class="tag">Static analysis</span></div></article>
+      <article class="card skill-card reveal"><h3>Frontend</h3><p>Live web products people actually use, including real-time ones.</p><div class="tag-list"><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">WebRTC</span><span class="tag">MQTT</span><span class="tag">PWA</span><span class="tag">IndexedDB</span><span class="tag">HTML</span><span class="tag">CSS</span></div></article>
+      <article class="card skill-card reveal"><h3>Writing</h3><p>The words that sell the product and explain how it works.</p><div class="tag-list"><span class="tag">LinkedIn ghostwriting</span><span class="tag">SEO blog writing</span><span class="tag">Website &amp; landing-page copy</span><span class="tag">Copywriting</span><span class="tag">Research &amp; fact-checking</span><span class="tag">Editing</span><span class="tag">Technical documentation</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ENGINEERING ============ -->
+<section class="section" id="engineering">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <p class="kicker">Engineering</p>
+        <h2>Cloud, DevOps and AI systems, in the open</h2>
+      </div>
+      <p class="lede">
+        These are not screenshots of somebody else's dashboard. Each project links straight to the
+        repository, so you can read the Terraform, the workflows and the tests yourself.
+      </p>
+    </div>
+    <div class="proj-grid">
+      <article class="card proj-card reveal">
+        <span class="work-label">AWS EKS · Terraform · Helm</span>
+        <h3>LinkForge — AWS EKS DevOps platform</h3>
+        <p>A FastAPI URL shortener with the full stack that runs it on Amazon EKS. Terraform modules define the VPC across availability zones, private-subnet managed node groups, ECR, IAM OIDC with IRSA, optional RDS PostgreSQL, S3 remote state with a DynamoDB lock, KMS encryption for Kubernetes secrets and CloudWatch control-plane logs, with separate dev and prod environments. GitHub Actions builds a non-root Docker image, scans it with Trivy, pushes to ECR and installs the Helm release.</p>
+        <div class="tag-list"><span class="tag">AWS EKS</span><span class="tag">Terraform</span><span class="tag">Kubernetes</span><span class="tag">Helm</span><span class="tag">FastAPI</span><span class="tag">Prometheus</span></div>
+        <a class="proj-link" href="https://github.com/taha080/aws-eks-devops-platform" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+      <article class="card proj-card reveal">
+        <span class="work-label">GitOps · Argo CD · Kustomize</span>
+        <h3>GitOps Kubernetes pipeline</h3>
+        <p>End-to-end GitOps delivery where nobody deploys by hand. GitHub Actions runs the Python tests, builds both Kustomize overlays, publishes the image to GHCR and commits the new image tag back to the prod overlay. The repo carries the Argo CD Application that tracks prod, a kind bootstrap script, probes, resource limits and a loop-safe validation workflow.</p>
+        <div class="tag-list"><span class="tag">Argo CD</span><span class="tag">Kustomize</span><span class="tag">GitHub Actions</span><span class="tag">GHCR</span><span class="tag">kind</span></div>
+        <a class="proj-link" href="https://github.com/taha080/gitops-k8s-pipeline" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+      <article class="card proj-card reveal">
+        <span class="work-label">Python · Static analysis · CI</span>
+        <h3>ai-pr-reviewer-action</h3>
+        <p>An open-source GitHub Action that reviews pull-request diffs for security issues, bug patterns, complexity and missing tests, using Python static analysis with an optional model pass. It has over 500 passing tests, CI on every pull request and regular numbered releases — and it reviews its own repository before each release ships.</p>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">GitHub Actions</span><span class="tag">pytest</span><span class="tag">Security</span></div>
+        <a class="proj-link" href="https://github.com/taha080/ai-pr-reviewer-action" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+      <article class="card proj-card reveal">
+        <span class="work-label">Go · APIs · Prometheus</span>
+        <h3>Go API gateway with rate limiting</h3>
+        <p>A single-binary API gateway written in Go: API-key authentication, per-key token-bucket rate limiting, a YAML-configured reverse proxy and Prometheus metrics. One binary, no database to babysit, and limits enforced per key rather than globally.</p>
+        <div class="tag-list"><span class="tag">Go</span><span class="tag">REST APIs</span><span class="tag">Rate limiting</span><span class="tag">Prometheus</span></div>
+        <a class="proj-link" href="https://github.com/taha080/api-gateway-ratelimit" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+    </div>
+    <p class="proj-more reveal">
+      Also on GitHub: an <a href="https://github.com/taha080/ai-agent-mcp" target="_blank" rel="noopener">MCP AI agent</a> that calls web search and HTTP tools,
+      a <a href="https://github.com/taha080/rag-docs-assistant" target="_blank" rel="noopener">RAG document assistant</a> that answers with citations,
+      an <a href="https://github.com/taha080/llm-observability-dashboard" target="_blank" rel="noopener">LLM observability dashboard</a>,
+      <a href="https://github.com/taha080/skill-guard" target="_blank" rel="noopener">skill-guard</a>,
+      plus live products <a href="https://taha080.github.io/athera-talks/" target="_blank" rel="noopener">Athera Talks</a> (React, TypeScript, Supabase, WebRTC chat and voice)
+      and <a href="https://taha080.github.io/watch-together/" target="_blank" rel="noopener">Watch Together</a> (synchronized video rooms for six).
+      Need a pipeline, an API, an AI tool — or the writing that sells one? <a href="#contact">Message me</a>.
+    </p>
   </div>
 </section>
 
